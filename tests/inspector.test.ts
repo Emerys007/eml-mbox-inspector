@@ -27,7 +27,7 @@ const SAMPLE_EML = [
   "--b1--",
 ].join("\r\n");
 
-describe("@appsync/eml-mbox-inspector", () => {
+describe("@app-sync/eml-mbox-inspector", () => {
   it("parses folded headers, auth results, and SHA-256 attachment manifest", async () => {
     const parsed = await parseEmlMessage(SAMPLE_EML);
     expect(parsed.subject).toBe("Invoice 4012 , Follow-up");

@@ -1,5 +1,5 @@
 {
-  "name": "@appsync/eml-mbox-inspector",
+  "name": "@app-sync/eml-mbox-inspector",
   "version": "1.0.0",
   "description": "Zero-dependency RFC 5322 .eml and mbox header parser, DKIM/SPF/DMARC summary extractor, and SHA-256 attachment manifest builder.",
   "license": "MIT",

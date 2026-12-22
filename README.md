@@ -1,4 +1,4 @@
-# @appsync/eml-mbox-inspector
+# @app-sync/eml-mbox-inspector
 
 Zero-dependency RFC 5322 `.eml` and `mbox` header parser, DKIM/SPF/DMARC summary extractor, and SHA-256 attachment manifest builder. Runs anywhere Web Crypto is available (Node 20+, Cloudflare Workers, and modern browsers).
 
@@ -12,7 +12,7 @@ Zero-dependency RFC 5322 `.eml` and `mbox` header parser, DKIM/SPF/DMARC summary
 ## Usage
 
 ```ts
-import { inspectMbox, parseEmlMessage } from "@appsync/eml-mbox-inspector";
+import { inspectMbox, parseEmlMessage } from "@app-sync/eml-mbox-inspector";
 
 const email = await parseEmlMessage(rawEmlString);
 console.log(email.auth, email.attachments);
